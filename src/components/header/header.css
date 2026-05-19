@@ -1,0 +1,733 @@
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+  position: sticky;
+  top: 0;
+  width: 100%;
+  min-height: 70px;
+  padding: 0 24px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e7eb;
+  top: 0;
+  z-index: 999;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.nav-left{
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* LOGO */
+.logo-box{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.logo-tag{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  font-weight: 400;
+  font-size: 40px;
+}
+
+.logo{
+  font-size: 22px;
+  font-weight: 800;
+  color: #111827;
+  letter-spacing: -0.4px;
+}
+
+/* NAV LINKS */
+.nav-links{
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a{
+  text-decoration: none;
+  color: #111827;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover{
+  color: #2563eb;
+}
+
+/* RIGHT SIDE */
+.nav-right{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-wrapper{
+  position: relative;
+}
+
+.search-box{
+  width: 260px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  background: #ffffff;
+}
+
+.search-icon{
+  font-size: 18px;
+  color: #6b7280;
+  margin-right: 8px;
+}
+
+.search-box input{
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #111827;
+}
+
+/* DROPDOWN */
+.search-dropdown{
+  position: absolute;
+  top: 55px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 320px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  padding: 12px;
+  z-index: 999;
+}
+
+.dropdown-heading{
+  font-size: 13px;
+  font-weight: 700;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.dropdown-item{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.dropdown-item:hover{
+  background: #f3f4f6;
+}
+
+.drop-icon{
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.dropdown-item-inner{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dropdown-title-text{
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.no-result{
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  padding: 10px 0;
+}
+
+/* =========================
+   THEME
+========================= */
+
+.theme-btn{
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  color: #111827;
+  transition: 0.3s;
+}
+
+.theme-btn:hover{
+  background: #e5e7eb;
+}
+
+/* =========================
+   AUTH BUTTONS
+========================= */
+
+.auth-buttons{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.login-btn,
+.register-btn{
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.login-btn{
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.login-btn:hover{
+  background: #e5e7eb;
+}
+
+.register-btn{
+  background: #2563eb;
+  color: white;
+}
+
+.register-btn:hover{
+  background: #1d4ed8;
+}
+
+/* =========================
+   PROFILE
+========================= */
+
+.profile-btn{
+  text-decoration: none;
+}
+
+.profile-avatar{
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-avatar-fallback{
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+
+.hamburger{
+  display: none;
+  cursor: pointer;
+  color: #111827;
+}
+
+/* MOBILE AUTH */
+.mobile-only-auth{
+  display: none;
+}
+
+/* =========================
+   MOBILE DESIGN
+========================= */
+
+@media (max-width: 768px){
+
+  /* NAVBAR */
+  .navbar{
+    min-height: 64px;
+    padding: 10px 14px;
+    align-items: flex-start;
+    row-gap: 12px;
+  }
+
+  /* LEFT SIDE */
+  .nav-left{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* RIGHT SIDE */
+  .nav-right{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    order: 3;
+  }
+
+  /* LOGO */
+  .logo{
+    font-size: 18px;
+    display: block;
+  }
+
+  .logo-tag{
+    font-size: 34px;
+  }
+
+  /* HAMBURGER */
+  .hamburger{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 1002;
+  }
+
+  /* SIDEBAR */
+  .nav-links{
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 280px;
+    height: 100vh;
+    background: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 18px;
+    transition: 0.35s ease;
+    z-index: 1001;
+    gap: 0;
+    border-right: 1px solid #e5e7eb;
+  }
+
+  .nav-links.menu-open{
+    left: 0;
+  }
+
+  /* SIDEBAR TITLE */
+  .nav-links::before{
+    content: "CodeWithSanowar";
+    font-size: 22px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 40px;
+    padding-left: 6px;
+  }
+
+  /* MENU LINKS */
+  .nav-links a{
+    width: 100%;
+    text-decoration: none;
+    color: #111827;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 18px 0;
+    transition: 0.3s;
+  }
+
+  .nav-links a:hover{
+    color: #2563eb;
+  }
+
+  /* MOBILE AUTH */
+  .mobile-only-auth{
+    display: block;
+    width: 100%;
+    margin-top: auto;
+    padding-top: 24px;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .mobile-auth-buttons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .mobile-auth-buttons .login-btn,
+  .mobile-auth-buttons .register-btn{
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .mobile-auth-buttons .login-btn{
+    background: white;
+    border: 1px solid #d1d5db;
+    color: #111827;
+  }
+
+  .mobile-auth-buttons .register-btn{
+    background: white;
+    border: 1px solid #d1d5db;
+    color: #111827;
+  }
+
+  /* =========================
+     MOBILE SEARCH FIX
+  ========================= */
+
+  .search-wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .search-box{
+    width: 100%;
+    max-width: 420px;
+    height: 44px;
+    border-radius: 999px;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .search-box input{
+    display: block;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #111827;
+  }
+
+  .search-icon{
+    margin-right: 0;
+    font-size: 20px;
+    color: #6b7280;
+  }
+
+  .search-dropdown{
+    width: 100%;
+    max-width: 320px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* HIDE UNUSED */
+  .theme-btn{
+    display: none;
+  }
+
+  .desktop-auth{
+    display: none;
+  }
+
+}
+
+/* =========================
+   EXTRA SMALL DEVICES
+========================= */
+
+@media(max-width:480px){
+
+  .navbar{
+    padding: 10px;
+  }
+
+  .logo{
+    font-size: 16px;
+  }
+
+  .logo-tag{
+    font-size: 30px;
+  }
+
+  .search-box{
+    max-width: 100%;
+    height: 42px;
+  }
+
+  .search-dropdown{
+    width: 95%;
+  }
+
+}
+
+/* =========================
+   SEARCH MODAL
+========================= */
+
+.search-modal-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 9999;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.search-modal{
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  animation: searchPop .3s ease;
+}
+
+.search-modal-top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.search-modal-top h2{
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.search-close{
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.search-modal-box{
+  width: 100%;
+  height: 60px;
+  background: #f3f4f6;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  gap: 12px;
+}
+
+.search-modal-icon{
+  font-size: 24px;
+  color: #777;
+}
+
+.search-modal-box input{
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 20px;
+}
+
+.search-tags{
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.search-tags button{
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #f1f1f1;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.search-tags button:first-child{
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.search-results{
+  margin-top: 40px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.search-result-item{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.search-result-item:hover{
+  background: #f5f5f5;
+}
+
+.search-empty{
+  text-align: center;
+  color: #777;
+  font-size: 28px;
+  margin-top: 80px;
+}
+
+@keyframes searchPop{
+  from{
+    opacity: 0;
+    transform: translateY(-20px) scale(.95);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+
+
+
+/* MOBILE AUTH */
+.mobile-auth {
+  display: none;
+}
+
+.mobile-auth-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.mobile-profile-btn {
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+
+  .mobile-auth {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .mobile-auth-buttons .login-btn,
+  .mobile-auth-buttons .register-btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+  }
+
+}
+
+
+
+/* =========================
+   DESKTOP AUTH
+========================= */
+
+.desktop-auth {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* PROFILE BUTTON */
+.profile-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* PROFILE IMAGE */
+.profile-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #2563eb;
+}
+
+/* FALLBACK LETTERS */
+.profile-avatar-fallback {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+/* =========================
+   MOBILE FIX
+========================= */
+
+@media (max-width: 768px) {
+
+  /* KEEP PROFILE ICON VISIBLE */
+  .desktop-auth {
+    display: flex;
+    align-items: center;
+  }
+
+  /* HIDE LOGIN/SIGNUP ON MOBILE TOPBAR */
+  .auth-buttons {
+    display: none;
+  }
+
+  /* SMALLER MOBILE PROFILE */
+  .profile-avatar,
+  .profile-avatar-fallback {
+    width: 38px;
+    height: 38px;
+    font-size: 14px;
+  }
+
+}

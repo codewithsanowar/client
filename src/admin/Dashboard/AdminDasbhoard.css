@@ -1,0 +1,75 @@
+/* ===== MAIN CONTAINER ===== */
+.main-comtain {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+
+    padding: 20px;
+}
+
+.dashbord-content{
+        display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 10px;
+    justify-items: center;
+}
+
+
+/* ===== CARD BOX ===== */
+.box {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    color: #fff;
+
+    padding: 25px 20px;
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* ===== HOVER EFFECT ===== */
+.box:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* ===== TITLE ===== */
+.box p:first-child {
+    font-size: 16px;
+    color: #cbd5e1;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+/* ===== NUMBER ===== */
+.box p:last-child {
+    font-size: 32px;
+    font-weight: bold;
+
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .main-comtain {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .box {
+        padding: 20px;
+    }
+
+    .box p:last-child {
+        font-size: 26px;
+    }
+}

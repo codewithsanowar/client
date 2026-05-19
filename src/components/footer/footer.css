@@ -1,0 +1,108 @@
+/* FOOTER */
+.footer {
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
+}
+
+html.dark .footer {
+  background: var(--nav);
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* LEFT */
+.footer-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-logo span {
+  font-size: 20px;
+  font-weight: bold;
+  color: #7c3aed;
+}
+
+.footer-text {
+  font-size: 11px;
+  margin-left: 15px;
+  padding-left: 15px;
+  border-left: 2px solid #e5e7eb;
+}
+
+.footer-text a {
+  margin-left: 5px;
+  color: #6b7280;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  color: #7c3aed;
+}
+
+/* ICONS */
+.footer-icons {
+  display: flex;
+  gap: 15px;
+}
+
+
+
+.icon {
+
+  font-size: 30px;
+    padding: 23px;
+  width: 68px;
+  height: 74px;
+  display: inline-block;
+  background: #ffffff;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+.offer-card h3{
+   margin: 23px;
+}
+
+
+
+.icon:hover {
+  background: #f2f2f4;
+}
+
+/* OPTIONAL: simple icon colors (placeholder) */
+.fb { background: #ffffff,}
+.twitter { background: #ffffff; }
+.insta { background: #ffffff; }
+.linkedin { background: #ffffff; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer-left {
+    flex-direction: column;
+  }
+
+  .footer-text {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: none;
+  }
+}

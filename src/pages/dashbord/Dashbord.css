@@ -1,0 +1,96 @@
+/* Main container */
+.student-dashbord {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f7f4f4;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+.student-dashbord h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Grid layout (FIXED) */
+.dashbord-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 10px;
+  justify-items: center;
+  /* center cards like your UI */
+}
+
+/* Empty state */
+.dashbord-content p {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 18px;
+  opacity: 0.7;
+  margin-top: 0;
+  color: #555;
+}
+
+/* Card animation */
+.dashbord-content>* {
+  animation: fadeInUp 0.5s ease forwards;
+  opacity: 0;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 768px) {
+  .student-dashbord {
+    padding: 20px 10px;
+  }
+
+  .course-card.user-height {
+    height: 410px;
+  }
+
+
+  .course-card.admin-height {
+    height: 500px;
+  }
+
+  .student-dashbord h2 {
+    font-size: 24px;
+  }
+
+  .dashbord-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    padding: 5px;
+  }
+
+  .dashbord-content p {
+    font-size: 12px;
+  }
+
+  .course-card img {
+    height: 83px;
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 0px;
+  }
+}

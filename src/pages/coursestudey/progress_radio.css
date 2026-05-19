@@ -1,0 +1,10 @@
+/* Styles used for the lectures CTA button area */
+
+.lectures-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+

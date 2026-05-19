@@ -1,0 +1,389 @@
+/* =========================
+   PAGE BACKGROUND
+========================= */
+
+.course-study-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* =========================
+   COURSE CARD
+========================= */
+
+/* CourseStudey page should not own CourseCard styling.
+   Kept only page-level layout rules in this file. */
+
+
+.course-study-page .course-card:hover {
+  transform: translateY(-5px);
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+
+.course-study-page .course-card img {
+  width: 100%;
+
+  height: 225px;
+  object-fit: cover;
+  border-radius: 7px;
+  display: block;
+  margin-bottom: 0;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.course-study-page .course-card h2 {
+
+  font-size: 24px;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.course-study-page .course-card h4 {
+  font-size: 14px;
+
+  opacity: 0.85;
+  margin-bottom: 15px;
+  padding: 0 10px;
+  line-height: 1.5;
+}
+
+/* =========================
+   INFO SECTION
+========================= */
+
+.course-study-page .course-info {
+
+  margin-bottom: 20px;
+}
+
+.course-study-page .course-info h5 {
+
+  font-size: 13px;
+  opacity: 0.7;
+  margin: 4px 0;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.course-study-page .btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 100px;
+  border-radius: 25px;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  width: fit-content;
+  margin: auto;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #6366f1, #38bdf8);
+  border: none;
+  transform: scale(1.05);
+}
+
+/* =========================
+   USER CARD HEIGHT
+========================= */
+
+.user-card {
+  height: 521px;
+}
+
+/* =========================
+   ADMIN CARD HEIGHT
+========================= */
+
+.admin-card {
+  height: 590px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1200px) {
+  .course-study-page .course-card {
+    width: 320px;
+  }
+
+}
+
+@media (max-width: 992px) {
+  .course-study-page .course-card {
+    max-width: 340px;
+    margin: auto;
+  }
+
+  .course-content h3 {
+    font-size: 22px;
+  }
+
+  .price {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .course-card {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding-bottom: 20px;
+  }
+
+  .course-card.user-height {
+    height: auto;
+  }
+
+  .course-card.admin-height {
+    height: auto;
+  }
+
+  .course-card img {
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+    object-fit: contain;
+    background: #0f172a;
+  }
+
+  .course-content {
+    padding: 14px;
+  }
+
+  .course-content h3 {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .course-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .meta {
+    gap: 20px;
+  }
+
+  .meta span {
+    font-size: 13px;
+  }
+
+  .price {
+    font-size: 26px;
+    margin-bottom: 16px;
+  }
+
+  .common-btn {
+    padding: 13px;
+    font-size: 15px;
+  }
+
+  .delete-btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .btn {
+    width: 90%;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .course-card {
+    padding: 8px;
+    width: 100%;
+    max-width: 100%;
+    min-height: auto;
+  }
+
+  .course-card.user-height,
+  .course-card.admin-height {
+    min-height: auto;
+  }
+
+  .course-card img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+
+  .course-content {
+    padding: 12px;
+  }
+
+  .course-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .course-desc {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  .meta {
+    gap: 12px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .meta span {
+    font-size: 13px;
+  }
+
+  .price {
+    font-size: 24px;
+  }
+
+  .common-btn {
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+
+  .admin-actions {
+    padding: 0 12px 12px;
+  }
+
+  .delete-btn {
+    padding: 11px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+
+@media (max-width: 576px) {
+  .course-card {
+    padding: 8px;
+    width: 100%;
+    max-width: 100%;
+    min-height: auto;
+  }
+
+  .course-card.user-height,
+  .course-card.admin-height {
+    min-height: auto;
+  }
+
+  .course-card img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+
+  .course-content {
+    padding: 12px;
+  }
+
+  .course-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .course-desc {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  .meta {
+    gap: 12px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .meta span {
+    font-size: 13px;
+  }
+
+  .price {
+    font-size: 24px;
+  }
+
+  .common-btn {
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+
+  .admin-actions {
+    padding: 0 12px 12px;
+  }
+
+  .delete-btn {
+    padding: 11px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .course-card img {
+    width: 100%;
+    height: auto;
+    max-height: 180px;
+    object-fit: contain;
+  }
+
+  .course-content h3 {
+    font-size: 17px;
+  }
+
+  .price {
+    font-size: 22px;
+  }
+
+  .common-btn {
+    font-size: 13px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 11px;
+  }
+}

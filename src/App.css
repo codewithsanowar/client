@@ -1,0 +1,118 @@
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+}
+
+/* Hide scrollbars globally */
+* {
+  scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none;  /* IE/Edge */
+}
+
+*::-webkit-scrollbar {
+  display: none;  /* Webkit browsers */
+}
+
+html {
+  overflow-x: hidden;
+}
+
+/* Global dark mode */
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --card: #f3f4f6;
+  --border: #e5e7eb;
+  --nav: #ffffff;
+}
+
+html.dark {
+  --bg: #0b1220;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --card: #0f172a;
+  --border: #22304a;
+  --nav: #0b1220;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Broad dark-mode overrides (quick fix)
+   Note: we keep original CSS but ensure core layout reads correctly. */
+html.dark body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+html.dark a {
+  color: var(--text);
+}
+
+html.dark a:hover {
+  color: #60a5fa;
+}
+
+html.dark .bg-white,
+html.dark .card,
+html.dark .footer {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+html.dark .text-white,
+html.dark .muted,
+html.dark .footer-text,
+html.dark .role {
+  color: var(--muted) !important;
+}
+
+
+/* header uses CSS vars */
+.navbar {
+  position: sticky;
+  background: var(--nav);
+  border-bottom: 1px solid var(--border);
+}
+
+
+
+.nav-links a {
+  color: var(--text);
+}
+
+.search-box {
+  background: var(--card);
+  border-color: var(--border);
+}
+
+
+.search-icon,
+.shortcut {
+  color: var(--muted) !important;
+}
+
+.search-box input {
+  color: var(--text);
+}
+
+.theme-btn {
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.theme-btn:hover {
+  background: var(--card);
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+

@@ -1,0 +1,96 @@
+/* Page Container */
+.courses {
+  padding: 7px;
+  
+  min-height: 100vh;
+  background: white;
+  color: #fff;
+  text-align: center;
+}
+
+/* Heading */
+.courses h2 {
+  padding-top: 30px;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: black;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Grid Layout */
+.course-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding-top: 9px;
+}
+
+@media (max-width: 1200px) {
+  .course-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .course-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .course-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Empty / Error Message */
+.course-container p {
+ display: inline-grid-lanes;
+  color: #4c4c4d;
+  grid-column: 1 / -1;
+}
+
+/* Smooth fade animation */
+.course-container > * {
+  animation: fadeUp 0.6s ease forwards;
+  opacity: 0;
+}
+
+/* Stagger animation */
+.course-container > *:nth-child(1) { animation-delay: 0.1s; }
+.course-container > *:nth-child(2) { animation-delay: 0.2s; }
+.course-container > *:nth-child(3) { animation-delay: 0.3s; }
+.course-container > *:nth-child(4) { animation-delay: 0.4s; }
+.course-container > *:nth-child(5) { animation-delay: 0.5s; }
+.course-container > *:nth-child(6) { animation-delay: 0.6s; }
+
+/* Animation Keyframes */
+@keyframes fadeUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .courses {
+    padding: 30px 5%;
+  }
+
+  .courses h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Scrollbar styles removed globally */
+
+
+

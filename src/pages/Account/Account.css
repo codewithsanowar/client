@@ -1,0 +1,109 @@
+/* Account.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #2c3e50);
+}
+
+/* Profile Card Container */
+.profile {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card Design */
+.profile-info {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 350px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: 0.4s ease;
+}
+
+/* Hover Effect */
+.profile-info:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Title */
+.profile h2 {
+  position: absolute;
+  top: 100px;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* Text Styling */
+.profile-info p {
+  font-size: 16px;
+  margin: 15px 0;
+  color: #000000;
+}
+
+.profile-info strong {
+  color: #000000;
+}
+
+/* Button */
+.common-btn {
+  margin-bottom: 22px;
+  padding: 12px 20px;
+  border: none;
+  outline: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  transition: all 0.3s ease;
+}
+.common-btn-1 {
+  margin-top: 20px;
+  padding: 12px 109px;
+  border: none;
+  outline: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff0040, #ff0040);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.common-btn:hover {
+  background: linear-gradient(135deg, #ff9966, #6b0d0e);
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(255, 94, 98, 0.5);
+}
+.common-btn-1:hover {
+  background: linear-gradient(135deg, #ff9966, #6b0d0e);
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(84, 21, 22, 0.5);
+}
+
+/* Icon Styling */
+.common-btn svg {
+  font-size: 18px;
+}
